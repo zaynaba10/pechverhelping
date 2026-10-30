@@ -1,0 +1,13 @@
+# Wachtwoorden en databankgegevens: NOOIT committen
+config/config.ini
+
+# Mac en editors
+.DS_Store
+.idea/
+.vscode/
+
+# Composer
+/vendor/
+
+# Logs
+*.log
