@@ -6,12 +6,15 @@ en de admin ziet klanten, dépanneurs en winst.
 
 ## Team
 
-| Wie | Deel van de app |
+| voornaam | Github |
 |---|---|
-| Zaynaba | Accounts, voertuigen en lidmaatschap |
-| Student 2 | Oproep plaatsen (klant) |
-| Student 3 | Dépanneur |
-| Student 4 | Admin en basis (Db-singleton, config, Railway) |
+| Zaynaba | zaynaba10 |
+| Denzel | denzel7292 |
+| Jesse | vangindertaeljesse-svg |
+| Vanesssa | Isaness |
+
+
+
 
 ## Installatie
 
@@ -30,6 +33,13 @@ css/        opmaak
 config/     config.example.ini (config.ini staat in .gitignore)
 database/   schema.sql
 ```
+
+## taakverdeling
+
+| Zaynaba | Accounts, voertuigen en lidmaatschap |
+| Student 2 | Oproep plaatsen (klant) |
+| Student 3 | Dépanneur |
+| Student 4 | Admin en basis (Db-singleton, config, Railway) |
 
 ## Git-afspraken
 
